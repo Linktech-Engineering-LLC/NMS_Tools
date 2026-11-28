@@ -1,11 +1,11 @@
 {
   "meta_version": 2,
   "build": {
-    "date": "2026-11-27T16:28:44Z",
+    "date": "2026-11-28T15:21:48Z",
     "commit": "de4aee7",
     "version": "1.0.0",
     "branch": "nightly",
-    "workflow_run_id": 46033381210
+    "workflow_run_id": 46159086954
 },
   "toolchain": {
     "python": "3.12.3",
@@ -23,9 +23,9 @@
       "type": "rpm",
       "os": "linux",
       "arch": "x86_64",
-      "size": 194741721,
-      "sha256": "888b3466dfc5984d8f5da7d07e576c9c8f52573c3ff6e1e51d13ac9c81f33c81",
-      "crc32": "63d625ca"
+      "size": 194740559,
+      "sha256": "479541570165549c349aee969818e0c70f1a9095706e391068f64320b5cc211a",
+      "crc32": "db3a3d09"
     }
 ,
     {
@@ -33,9 +33,9 @@
       "type": "deb",
       "os": "linux",
       "arch": "amd64",
-      "size": 193895650,
-      "sha256": "21b0584ae39d7e7bea88325519401158383d873c69211a2f24018c757acc63de",
-      "crc32": "2f199404"
+      "size": 193895998,
+      "sha256": "06b3b1a73081e90c766907351e5d0d2741e66124324096b32d21d05a24372cda",
+      "crc32": "468a4259"
     }
 ,
     {
@@ -43,9 +43,9 @@
       "type": "tgz",
       "os": "linux",
       "arch": "amd64",
-      "size": 194689032,
-      "sha256": "f5194e199d35fdc1419100ffcea5cf5695fcc8c8bde6be724a48aae1dde217f3",
-      "crc32": "7f65c649"
+      "size": 194689014,
+      "sha256": "e9fc6bfbcbd134d63dda4e2ab9211efa4d29b842c53feab65fbf13b09987971e",
+      "crc32": "bbb68166"
     }
 ,
     {
@@ -53,9 +53,9 @@
       "type": "zip",
       "os": "windows",
       "arch": "x86_64",
-      "size": 194689389,
-      "sha256": "a3f1e89bff3523e03fceccbb8c04048ac05c99eca86f5dbbd6d7943319d7f5f2",
-      "crc32": "22a3bb51"
+      "size": 194688355,
+      "sha256": "03aa71b5643d38d89a0efd9903d2f1a3392d8ea5f51c6b171125e4bfcf8b061e",
+      "crc32": "8095e063"
     }
   ]
 }
